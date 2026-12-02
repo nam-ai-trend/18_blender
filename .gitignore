@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Blender backups & temp
+*.blend1
+*.blend2
+*.blend@
+*.bphys
+
+# Render caches & intermediate media
+scratch/
+frames/
+frames_blob/
+clips/
+**/blender/*.mp4
+
+# Pipeline runtime logs
+jobs.txt
+*_job.json
+
+# Generated ad output directories
+nam_ad/
+nam_redsportscar_ad_v1/
+nam_sunscreen_ad_v3/
+nam_sunscreen_cinematic_ad_v1/
+nam_sunscreen_runner_ad/
+nam_sunscreen_runner_ad_v2/
